@@ -1,0 +1,12 @@
+{
+  "name": "fusesizecalculator-com",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "High-performance static SEO website and engineering calculator suite for fusesizecalculator.com",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "preview": "node scripts/preview-server.mjs"
+  }
+}
